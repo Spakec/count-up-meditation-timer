@@ -1,0 +1,4 @@
+body{margin:0;background:#0e0d0c;color:#f3ede3;font:17px/1.6 ui-rounded,-apple-system,"SF Pro Rounded",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:64px 24px}
+h1{font-weight:600;font-size:32px;margin:0 0 8px}h2{font-weight:600;font-size:20px;margin:36px 0 8px;color:#dcab66}
+p,li{color:rgba(243,237,227,.8)}a{color:#dcab66}.muted{color:rgba(243,237,227,.5);font-size:14px}
